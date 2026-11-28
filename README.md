@@ -37,4 +37,8 @@ flutter run
 - The Movie Database (TMDB) API
 
 ## 📜 License
-This project is open-source. You're welcome to use, modify, or share it freely!
+
+This project is licensed under the MIT License.
+See the [`LICENSE`](LICENSE) file for details.
+
+Copyright © 2026 Eduardo José Brenes Pérez.
